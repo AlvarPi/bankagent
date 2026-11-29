@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "swedbank",
   "name": "Swedbank",
-  "fetchedAt": "2026-11-28T01:44:37.090Z",
-  "generatedAt": "2026-11-28T01:44:41.992Z",
+  "fetchedAt": "2026-11-29T01:41:55.065Z",
+  "generatedAt": "2026-11-29T01:41:59.397Z",
   "sources": [
     {
       "kind": "api",
