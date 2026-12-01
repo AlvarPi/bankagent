@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "bigbank",
   "name": "Bigbank",
-  "fetchedAt": "2026-11-30T01:46:31.425Z",
-  "generatedAt": "2026-11-30T01:46:32.057Z",
+  "fetchedAt": "2026-12-01T01:36:40.607Z",
+  "generatedAt": "2026-12-01T01:36:41.311Z",
   "sources": [
     {
       "kind": "primary",
