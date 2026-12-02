@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:36:46.966Z",
+  "generatedAt": "2026-12-02T01:44:18.223Z",
   "files": [
     "llms.txt",
     "llms-full.txt",
@@ -440,7 +440,7 @@
           "contentType": "text/markdown",
           "bytes": 12298,
           "lines": 85,
-          "sha256": "362436260ccd86fe",
+          "sha256": "5a2b7589fb95dfc6",
           "title": "Lightyear",
           "sections": [
             "When to use Lightyear",
