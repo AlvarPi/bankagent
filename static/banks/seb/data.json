@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "seb",
   "name": "SEB",
-  "fetchedAt": "2026-12-02T01:44:04.947Z",
-  "generatedAt": "2026-12-02T01:44:12.365Z",
+  "fetchedAt": "2026-12-03T01:32:59.589Z",
+  "generatedAt": "2026-12-03T01:33:05.626Z",
   "sources": [
     {
       "kind": "api",
@@ -36,7 +36,7 @@
     {
       "product_type": "deposit",
       "label": "Kogumishoius (sh Digikassa)",
-      "rate_percent": 1.65,
+      "rate_percent": 1.85,
       "fee_cents": null,
       "source_url": "https://www.seb.ee/intressimaarad",
       "raw_text": "seb-collect: intressimaarad leht"
@@ -262,7 +262,7 @@
             "summary": "Paindlik kogumishoius (sh Digikassa) vabade vahendite kasvatamiseks igakuise sissemaksega.",
             "rates": [
               "1,65% aastas (k.a Digikassa) — seb.ee/eraklient/hoiuste-intressimaarad, 24.11.2026",
-              "Kogumishoius (sh Digikassa): 1.65% (https://www.seb.ee/intressimaarad)"
+              "Kogumishoius (sh Digikassa): 1.85% (https://www.seb.ee/intressimaarad)"
             ],
             "details": [
               "Paindlik sissemakse",
@@ -303,7 +303,7 @@
               "Mobiilirakendus"
             ],
             "rates": [
-              "Kogumishoius (sh Digikassa): 1.65% (https://www.seb.ee/intressimaarad)"
+              "Kogumishoius (sh Digikassa): 1.85% (https://www.seb.ee/intressimaarad)"
             ]
           },
           {
@@ -316,7 +316,7 @@
               "USA ja Euroopa börsid 0,14%, min 5 €",
               "Mikroinvesteerimine: ost/müük 0,5%, miinimumtasu ja haldustasu puudub",
               "Portfelli valitsemine kuni 1,2% + km aastas (alates 40 000 €)",
-              "Kogumishoius (sh Digikassa): 1.65% (https://www.seb.ee/intressimaarad)"
+              "Kogumishoius (sh Digikassa): 1.85% (https://www.seb.ee/intressimaarad)"
             ],
             "details": [
               "Mikroinvesteerimise ETF-id eurodes (võlakirja-ETF-id, ESG)",
@@ -334,7 +334,7 @@
               "Uue põlvkonna pension: seb.ee/eraklient/kogumine-ja-investeerimine/pension/uue-polvkonna-pension"
             ],
             "rates": [
-              "Kogumishoius (sh Digikassa): 1.65% (https://www.seb.ee/intressimaarad)"
+              "Kogumishoius (sh Digikassa): 1.85% (https://www.seb.ee/intressimaarad)"
             ]
           },
           {
@@ -342,7 +342,7 @@
             "url": "https://www.seb.ee/eraklient/kogumine-ja-investeerimine",
             "summary": "Lapse tuleviku jaoks säästmine kogumishoiuse või investeerimise kaudu.",
             "rates": [
-              "Kogumishoius (sh Digikassa): 1.65% (https://www.seb.ee/intressimaarad)"
+              "Kogumishoius (sh Digikassa): 1.85% (https://www.seb.ee/intressimaarad)"
             ]
           }
         ]
@@ -673,7 +673,7 @@
             "summary": "SEB Elu- ja Pensionikindlustus: riskielukindlustus, elukindlustusega kogumine; Kiire traumakindlustus (paketis tasuta). (Allikas: seb.ee/eraklient/kindlustus/elukindlustus/elukindlustus, seb.ee/kiire-traumakindlustus)",
             "rates": [
               "Kiire traumakindlustus paketis tasuta; hüvitis 50 / 100 / 200 € sõltuvalt traumast",
-              "Kogumishoius (sh Digikassa): 1.65% (https://www.seb.ee/intressimaarad)"
+              "Kogumishoius (sh Digikassa): 1.85% (https://www.seb.ee/intressimaarad)"
             ]
           }
         ]
