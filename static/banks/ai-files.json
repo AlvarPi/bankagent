@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:33:11.285Z",
+  "generatedAt": "2026-12-04T01:35:37.486Z",
   "files": [
     "llms.txt",
     "llms-full.txt",
@@ -59,7 +59,7 @@
               {
                 "url": "https://www.cooppank.ee/eraklient/kodu/remondilaen",
                 "status": 307,
-                "to": "https://www.cooppank.ee/eraklient/kodu/remondilaen/b"
+                "to": "https://www.cooppank.ee/eraklient/kodu/remondilaen/a"
               }
             ]
           }
@@ -194,28 +194,41 @@
           "url": "https://luminor.ee/llms.txt",
           "status": 200,
           "verdict": "soft-404",
-          "contentType": "text/html"
+          "contentType": "text/html",
+          "redirects": [
+            "302 https://luminor.ee/llms.txt"
+          ],
+          "finalUrl": "https://luminor.ee/cfindex.html"
         },
         "llms-full.txt": {
           "url": "https://luminor.ee/llms-full.txt",
           "status": 200,
           "verdict": "soft-404",
-          "contentType": "text/html"
+          "contentType": "text/html",
+          "redirects": [
+            "302 https://luminor.ee/llms-full.txt"
+          ],
+          "finalUrl": "https://luminor.ee/cfindex.html"
         },
         ".well-known/llms.txt": {
           "url": "https://luminor.ee/.well-known/llms.txt",
           "status": 200,
           "verdict": "soft-404",
-          "contentType": "text/html"
+          "contentType": "text/html",
+          "redirects": [
+            "302 https://luminor.ee/.well-known/llms.txt"
+          ],
+          "finalUrl": "https://luminor.ee/cfindex.html"
         },
         "robots.txt": {
           "url": "https://luminor.ee/robots.txt",
           "status": 200,
-          "verdict": "ok",
-          "contentType": "text/plain",
-          "bytes": 67,
-          "lines": 4,
-          "sha256": "90d24bc3bf698ac1"
+          "verdict": "soft-404",
+          "contentType": "text/html",
+          "redirects": [
+            "302 https://luminor.ee/robots.txt"
+          ],
+          "finalUrl": "https://luminor.ee/cfindex.html"
         }
       }
     },
@@ -440,7 +453,7 @@
           "contentType": "text/markdown",
           "bytes": 12298,
           "lines": 85,
-          "sha256": "5a2b7589fb95dfc6",
+          "sha256": "4a2cfd8338a65127",
           "title": "Lightyear",
           "sections": [
             "When to use Lightyear",
