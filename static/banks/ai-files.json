@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:35:37.486Z",
+  "generatedAt": "2026-12-05T01:49:21.972Z",
   "files": [
     "llms.txt",
     "llms-full.txt",
@@ -194,41 +194,28 @@
           "url": "https://luminor.ee/llms.txt",
           "status": 200,
           "verdict": "soft-404",
-          "contentType": "text/html",
-          "redirects": [
-            "302 https://luminor.ee/llms.txt"
-          ],
-          "finalUrl": "https://luminor.ee/cfindex.html"
+          "contentType": "text/html"
         },
         "llms-full.txt": {
           "url": "https://luminor.ee/llms-full.txt",
           "status": 200,
           "verdict": "soft-404",
-          "contentType": "text/html",
-          "redirects": [
-            "302 https://luminor.ee/llms-full.txt"
-          ],
-          "finalUrl": "https://luminor.ee/cfindex.html"
+          "contentType": "text/html"
         },
         ".well-known/llms.txt": {
           "url": "https://luminor.ee/.well-known/llms.txt",
           "status": 200,
           "verdict": "soft-404",
-          "contentType": "text/html",
-          "redirects": [
-            "302 https://luminor.ee/.well-known/llms.txt"
-          ],
-          "finalUrl": "https://luminor.ee/cfindex.html"
+          "contentType": "text/html"
         },
         "robots.txt": {
           "url": "https://luminor.ee/robots.txt",
           "status": 200,
-          "verdict": "soft-404",
-          "contentType": "text/html",
-          "redirects": [
-            "302 https://luminor.ee/robots.txt"
-          ],
-          "finalUrl": "https://luminor.ee/cfindex.html"
+          "verdict": "ok",
+          "contentType": "text/plain",
+          "bytes": 67,
+          "lines": 4,
+          "sha256": "90d24bc3bf698ac1"
         }
       }
     },
@@ -453,7 +440,7 @@
           "contentType": "text/markdown",
           "bytes": 12298,
           "lines": 85,
-          "sha256": "4a2cfd8338a65127",
+          "sha256": "f628b8b36553e65e",
           "title": "Lightyear",
           "sections": [
             "When to use Lightyear",
