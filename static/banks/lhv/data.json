@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "lhv",
   "name": "LHV",
-  "fetchedAt": "2026-12-06T01:30:32.945Z",
-  "generatedAt": "2026-12-06T01:30:41.471Z",
+  "fetchedAt": "2026-12-07T01:47:59.316Z",
+  "generatedAt": "2026-12-07T01:48:08.389Z",
   "sources": [
     {
       "kind": "reference",

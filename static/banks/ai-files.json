@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:30:47.546Z",
+  "generatedAt": "2026-12-07T01:48:13.833Z",
   "files": [
     "llms.txt",
     "llms-full.txt",
@@ -438,9 +438,9 @@
           "status": 200,
           "verdict": "ok",
           "contentType": "text/markdown",
-          "bytes": 12298,
-          "lines": 85,
-          "sha256": "f628b8b36553e65e",
+          "bytes": 12486,
+          "lines": 87,
+          "sha256": "694a37b3130e414b",
           "title": "Lightyear",
           "sections": [
             "When to use Lightyear",
@@ -453,7 +453,7 @@
           "hasNumbers": true,
           "botStatus": 200,
           "links": {
-            "total": 61,
+            "total": 63,
             "broken": [],
             "redirected": []
           }

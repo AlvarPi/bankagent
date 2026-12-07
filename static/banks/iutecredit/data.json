@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "iutecredit",
   "name": "IuteCredit",
-  "fetchedAt": "2026-12-06T01:30:41.104Z",
-  "generatedAt": "2026-12-06T01:30:41.499Z",
+  "fetchedAt": "2026-12-07T01:48:07.431Z",
+  "generatedAt": "2026-12-07T01:48:08.416Z",
   "sources": [
     {
       "kind": "primary",

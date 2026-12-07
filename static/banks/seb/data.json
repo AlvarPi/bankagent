@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "seb",
   "name": "SEB",
-  "fetchedAt": "2026-12-06T01:30:34.030Z",
-  "generatedAt": "2026-12-06T01:30:41.477Z",
+  "fetchedAt": "2026-12-07T01:48:00.297Z",
+  "generatedAt": "2026-12-07T01:48:08.395Z",
   "sources": [
     {
       "kind": "api",
