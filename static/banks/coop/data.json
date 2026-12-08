@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "coop",
   "name": "Coop Pank",
-  "fetchedAt": "2026-12-07T01:47:59.101Z",
-  "generatedAt": "2026-12-07T01:48:08.362Z",
+  "fetchedAt": "2026-12-08T01:38:19.406Z",
+  "generatedAt": "2026-12-08T01:38:27.112Z",
   "sources": [
     {
       "kind": "primary",
@@ -176,14 +176,6 @@
       "fee_cents": null,
       "source_url": "https://www.cooppank.ee/eraklient/kodu/kodulaen",
       "raw_text": "mortgage-collect: näidistingimustel: krediidisumma 115 000 €, tagastamine 30 aasta jooksul 360 igakuise annuiteetmaksena, lepingutasu 100,00 €"
-    },
-    {
-      "product_type": "loan",
-      "label": "Kodukaitsja kodulaen: marginaal alates (+ 6 kuu EURIBOR)",
-      "rate_percent": 1.49,
-      "fee_cents": null,
-      "source_url": "https://www.cooppank.ee/eraklient/kodu/kodukaitsja-kodulaen",
-      "raw_text": "mortgage-collect: marginaal alates 1,49%"
     },
     {
       "product_type": "loan",
@@ -425,7 +417,6 @@
               "Kodulaen KKM näide: 4.306% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
               "Kodulaen KKM näite marginaal (+ 6 kuu EURIBOR): 1.6% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
               "Kodulaen KKM näite lepingutasu: 100,00 €: vaata allikat (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
-              "Kodukaitsja kodulaen: marginaal alates (+ 6 kuu EURIBOR): 1.49% (https://www.cooppank.ee/eraklient/kodu/kodukaitsja-kodulaen)",
               "Coop Panga baasintress (KPB, vanad laenud): 4.25% (https://www.cooppank.ee/eraklient/kodu/kodulaen)"
             ],
             "details": [
@@ -449,7 +440,6 @@
               "Kodulaen KKM näide: 4.306% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
               "Kodulaen KKM näite marginaal (+ 6 kuu EURIBOR): 1.6% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
               "Kodulaen KKM näite lepingutasu: 100,00 €: vaata allikat (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
-              "Kodukaitsja kodulaen: marginaal alates (+ 6 kuu EURIBOR): 1.49% (https://www.cooppank.ee/eraklient/kodu/kodukaitsja-kodulaen)",
               "Erakliendi hinnakiri (PDF lingid): vaata allikat (https://www.cooppank.ee/info/tingimused-ja-hinnakirjad)"
             ]
           },
@@ -470,7 +460,6 @@
               "Kodulaen KKM näide: 4.306% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
               "Kodulaen KKM näite marginaal (+ 6 kuu EURIBOR): 1.6% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
               "Kodulaen KKM näite lepingutasu: 100,00 €: vaata allikat (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
-              "Kodukaitsja kodulaen: marginaal alates (+ 6 kuu EURIBOR): 1.49% (https://www.cooppank.ee/eraklient/kodu/kodukaitsja-kodulaen)",
               "Coop Panga baasintress (KPB, vanad laenud): 4.25% (https://www.cooppank.ee/eraklient/kodu/kodulaen)"
             ],
             "details": [
@@ -627,7 +616,6 @@
               "Aastane reisikindlustus 8,9 €/kuus (paketikliendile)",
               "Piirideta pakett 6,99 €/kuus sisaldab isiklikku reisikindlustust",
               "Kodulaen KKM näite marginaal (+ 6 kuu EURIBOR): 1.6% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
-              "Kodukaitsja kodulaen: marginaal alates (+ 6 kuu EURIBOR): 1.49% (https://www.cooppank.ee/eraklient/kodu/kodukaitsja-kodulaen)",
               "Erakliendi hinnakiri (PDF lingid): vaata allikat (https://www.cooppank.ee/info/tingimused-ja-hinnakirjad)"
             ]
           },
@@ -775,7 +763,6 @@
               "Sularaha sissemakse Coopis kuni 4000 €/kuus tasuta",
               "Sularaha väljamakse 0,69 €/tehing",
               "Kodulaen KKM näite marginaal (+ 6 kuu EURIBOR): 1.6% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
-              "Kodukaitsja kodulaen: marginaal alates (+ 6 kuu EURIBOR): 1.49% (https://www.cooppank.ee/eraklient/kodu/kodukaitsja-kodulaen)",
               "Erakliendi hinnakiri (PDF lingid): vaata allikat (https://www.cooppank.ee/info/tingimused-ja-hinnakirjad)"
             ]
           },
@@ -809,7 +796,6 @@
               "Intress kasutatud summalt",
               "Kodulaen A-energiaklass: intress alates: 1.49% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
               "Kodulaen KKM näite marginaal (+ 6 kuu EURIBOR): 1.6% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
-              "Kodukaitsja kodulaen: marginaal alates (+ 6 kuu EURIBOR): 1.49% (https://www.cooppank.ee/eraklient/kodu/kodukaitsja-kodulaen)",
               "Coop Panga baasintress (KPB, vanad laenud): 4.25% (https://www.cooppank.ee/eraklient/kodu/kodulaen)"
             ],
             "details": [
@@ -871,7 +857,6 @@
             "summary": "Erakliendi ja ärikliendi hinnakirjad, kaartide ja arvelduse tüüptingimused (uuendused alates 01.08.2026).",
             "rates": [
               "Kodulaen KKM näite marginaal (+ 6 kuu EURIBOR): 1.6% (https://www.cooppank.ee/eraklient/kodu/kodulaen)",
-              "Kodukaitsja kodulaen: marginaal alates (+ 6 kuu EURIBOR): 1.49% (https://www.cooppank.ee/eraklient/kodu/kodukaitsja-kodulaen)",
               "Erakliendi hinnakiri (PDF lingid): vaata allikat (https://www.cooppank.ee/info/tingimused-ja-hinnakirjad)"
             ]
           },

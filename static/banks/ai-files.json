@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:48:13.833Z",
+  "generatedAt": "2026-12-08T01:38:33.738Z",
   "files": [
     "llms.txt",
     "llms-full.txt",
@@ -59,7 +59,7 @@
               {
                 "url": "https://www.cooppank.ee/eraklient/kodu/remondilaen",
                 "status": 307,
-                "to": "https://www.cooppank.ee/eraklient/kodu/remondilaen/b"
+                "to": "https://www.cooppank.ee/eraklient/kodu/remondilaen/a"
               }
             ]
           }
@@ -438,9 +438,9 @@
           "status": 200,
           "verdict": "ok",
           "contentType": "text/markdown",
-          "bytes": 12486,
+          "bytes": 12626,
           "lines": 87,
-          "sha256": "694a37b3130e414b",
+          "sha256": "301c2bc73cb403ec",
           "title": "Lightyear",
           "sections": [
             "When to use Lightyear",
