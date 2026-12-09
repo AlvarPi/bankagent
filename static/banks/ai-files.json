@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:38:33.738Z",
+  "generatedAt": "2026-12-09T01:37:01.670Z",
   "files": [
     "llms.txt",
     "llms-full.txt",
@@ -336,30 +336,27 @@
       "files": {
         "llms.txt": {
           "url": "https://www.bigbank.ee/llms.txt",
-          "status": 404,
+          "status": 403,
           "verdict": "puudub",
-          "contentType": "application/json"
+          "contentType": "text/html"
         },
         "llms-full.txt": {
           "url": "https://www.bigbank.ee/llms-full.txt",
-          "status": 404,
+          "status": 403,
           "verdict": "puudub",
-          "contentType": "application/json"
+          "contentType": "text/html"
         },
         ".well-known/llms.txt": {
           "url": "https://www.bigbank.ee/.well-known/llms.txt",
-          "status": 404,
+          "status": 403,
           "verdict": "puudub",
-          "contentType": "application/json"
+          "contentType": "text/html"
         },
         "robots.txt": {
           "url": "https://www.bigbank.ee/robots.txt",
-          "status": 200,
-          "verdict": "ok",
-          "contentType": "text/plain",
-          "bytes": 175,
-          "lines": 8,
-          "sha256": "d3e14b08726ac196"
+          "status": 403,
+          "verdict": "puudub",
+          "contentType": "text/html"
         }
       }
     },

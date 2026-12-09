@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "lightyear",
   "name": "Lightyear",
-  "fetchedAt": "2026-12-08T01:38:27.097Z",
-  "generatedAt": "2026-12-08T01:38:27.171Z",
+  "fetchedAt": "2026-12-09T01:36:56.245Z",
+  "generatedAt": "2026-12-09T01:36:56.321Z",
   "sources": [
     {
       "kind": "primary",
@@ -39,7 +39,7 @@
     {
       "product_type": "account",
       "label": "Kasvukonto GBP (APY)",
-      "rate_percent": 4.05,
+      "rate_percent": 4.06,
       "fee_cents": null,
       "source_url": "https://lightyear.com/et-ee/vaults",
       "raw_text": "lightyear-collect: Kasvukonto intress (rahaturufondi kaudu, mitte pangahoius)"
@@ -80,7 +80,7 @@
               "GBP / USD: vt lightyear.com/et-ee/vaults (eelmine seis 01.07.2026: GBP 3,83%, USD 3,68%)",
               "Miinimum 1 €, maksimumi pole",
               "Kasvukonto EUR (APY): 2.51% (https://lightyear.com/et-ee/vaults)",
-              "Kasvukonto GBP (APY): 4.05% (https://lightyear.com/et-ee/vaults)",
+              "Kasvukonto GBP (APY): 4.06% (https://lightyear.com/et-ee/vaults)",
               "Kasvukonto USD (APY): 4% (https://lightyear.com/et-ee/vaults)"
             ],
             "details": [
