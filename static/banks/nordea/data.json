@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "nordea",
   "name": "Nordea",
-  "fetchedAt": "2026-12-10T01:31:25.271Z",
-  "generatedAt": "2026-12-10T01:31:25.422Z",
+  "fetchedAt": "2026-12-11T01:32:01.040Z",
+  "generatedAt": "2026-12-11T01:32:01.201Z",
   "sources": [
     {
       "kind": "primary",
