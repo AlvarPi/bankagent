@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "wise",
   "name": "Wise",
-  "fetchedAt": "2026-12-12T01:46:46.311Z",
-  "generatedAt": "2026-12-12T01:46:47.564Z",
+  "fetchedAt": "2026-12-13T01:38:21.191Z",
+  "generatedAt": "2026-12-13T01:38:22.554Z",
   "sources": [
     {
       "kind": "primary",
@@ -96,7 +96,7 @@
       "rate_percent": null,
       "fee_cents": 576,
       "source_url": "https://api.wise.com/v3/quotes",
-      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale in seconds"
+      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale in 2 minutes"
     },
     {
       "product_type": "fee",
