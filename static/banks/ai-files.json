@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:38:28.548Z",
+  "generatedAt": "2026-12-14T01:48:12.464Z",
   "files": [
     "llms.txt",
     "llms-full.txt",
@@ -59,7 +59,7 @@
               {
                 "url": "https://www.cooppank.ee/eraklient/kodu/remondilaen",
                 "status": 307,
-                "to": "https://www.cooppank.ee/eraklient/kodu/remondilaen/a"
+                "to": "https://www.cooppank.ee/eraklient/kodu/remondilaen/b"
               }
             ]
           }
