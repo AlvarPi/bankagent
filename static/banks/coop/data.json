@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "coop",
   "name": "Coop Pank",
-  "fetchedAt": "2026-12-15T01:37:09.749Z",
-  "generatedAt": "2026-12-15T01:37:19.564Z",
+  "fetchedAt": "2026-12-16T01:39:15.454Z",
+  "generatedAt": "2026-12-16T01:39:23.720Z",
   "sources": [
     {
       "kind": "primary",

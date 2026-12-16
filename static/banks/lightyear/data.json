@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "lightyear",
   "name": "Lightyear",
-  "fetchedAt": "2026-12-15T01:37:19.549Z",
-  "generatedAt": "2026-12-15T01:37:19.620Z",
+  "fetchedAt": "2026-12-16T01:39:23.704Z",
+  "generatedAt": "2026-12-16T01:39:23.779Z",
   "sources": [
     {
       "kind": "primary",
@@ -47,7 +47,7 @@
     {
       "product_type": "account",
       "label": "Kasvukonto USD (APY)",
-      "rate_percent": 4.14,
+      "rate_percent": 4.19,
       "fee_cents": null,
       "source_url": "https://lightyear.com/et-ee/vaults",
       "raw_text": "lightyear-collect: Kasvukonto intress (rahaturufondi kaudu, mitte pangahoius)"
@@ -81,7 +81,7 @@
               "Miinimum 1 €, maksimumi pole",
               "Kasvukonto EUR (APY): 2.52% (https://lightyear.com/et-ee/vaults)",
               "Kasvukonto GBP (APY): 4.07% (https://lightyear.com/et-ee/vaults)",
-              "Kasvukonto USD (APY): 4.14% (https://lightyear.com/et-ee/vaults)"
+              "Kasvukonto USD (APY): 4.19% (https://lightyear.com/et-ee/vaults)"
             ],
             "details": [
               "Fond: BlackRock ICS Euro Liquidity Fund (Premier), ~66 mld €",
