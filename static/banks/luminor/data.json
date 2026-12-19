@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "luminor",
   "name": "Luminor",
-  "fetchedAt": "2026-12-18T01:37:20.608Z",
-  "generatedAt": "2026-12-18T01:37:24.895Z",
+  "fetchedAt": "2026-12-19T01:33:43.139Z",
+  "generatedAt": "2026-12-19T01:33:47.488Z",
   "sources": [
     {
       "kind": "api",
