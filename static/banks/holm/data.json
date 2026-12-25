@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "holm",
   "name": "Holm Bank",
-  "fetchedAt": "2026-12-24T01:37:00.560Z",
-  "generatedAt": "2026-12-24T01:37:02.000Z",
+  "fetchedAt": "2026-12-25T01:49:37.260Z",
+  "generatedAt": "2026-12-25T01:49:39.673Z",
   "sources": [
     {
       "kind": "primary",
