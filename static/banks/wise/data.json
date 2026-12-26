@@ -2,8 +2,8 @@
   "schema": "pankade-teenused/bank-knowledge/1",
   "slug": "wise",
   "name": "Wise",
-  "fetchedAt": "2026-12-25T01:49:36.672Z",
-  "generatedAt": "2026-12-25T01:49:39.671Z",
+  "fetchedAt": "2026-12-26T01:32:38.851Z",
+  "generatedAt": "2026-12-26T01:32:41.876Z",
   "sources": [
     {
       "kind": "primary",
@@ -84,43 +84,43 @@
     },
     {
       "product_type": "fee",
-      "label": "Ülekanne 1000 EUR → USD: tasu 6.21 €, kurss 1.06975, saaja saab 1063.11 USD",
+      "label": "Ülekanne 1000 EUR → USD: tasu 6.21 €, kurss 1.07262, saaja saab 1065.96 USD",
       "rate_percent": null,
       "fee_cents": 621,
       "source_url": "https://api.wise.com/v3/quotes",
-      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Monday 28 December"
+      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Monday"
     },
     {
       "product_type": "fee",
-      "label": "Ülekanne 1000 EUR → GBP: tasu 5.76 €, kurss 0.83695, saaja saab 832.13 GBP",
+      "label": "Ülekanne 1000 EUR → GBP: tasu 5.76 €, kurss 0.83851, saaja saab 833.68 GBP",
       "rate_percent": null,
       "fee_cents": 576,
       "source_url": "https://api.wise.com/v3/quotes",
-      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Saturday"
+      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale in seconds"
     },
     {
       "product_type": "fee",
-      "label": "Ülekanne 1000 EUR → SEK: tasu 6.02 €, kurss 11.2298, saaja saab 11162.2 SEK",
+      "label": "Ülekanne 1000 EUR → SEK: tasu 6.02 €, kurss 11.2394, saaja saab 11171.74 SEK",
       "rate_percent": null,
       "fee_cents": 602,
       "source_url": "https://api.wise.com/v3/quotes",
-      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Monday 28 December"
+      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Monday"
     },
     {
       "product_type": "fee",
-      "label": "Ülekanne 1000 EUR → PLN: tasu 6.2 €, kurss 4.42825, saaja saab 4400.79 PLN",
+      "label": "Ülekanne 1000 EUR → PLN: tasu 6.2 €, kurss 4.42685, saaja saab 4399.4 PLN",
       "rate_percent": null,
       "fee_cents": 620,
       "source_url": "https://api.wise.com/v3/quotes",
-      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Monday 28 December"
+      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Monday"
     },
     {
       "product_type": "fee",
-      "label": "Ülekanne 1000 EUR → NOK: tasu 5.82 €, kurss 10.6318, saaja saab 10569.92 NOK",
+      "label": "Ülekanne 1000 EUR → NOK: tasu 5.82 €, kurss 10.6555, saaja saab 10593.48 NOK",
       "rate_percent": null,
       "fee_cents": 582,
       "source_url": "https://api.wise.com/v3/quotes",
-      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Monday 28 December"
+      "raw_text": "wise-quote-api: pangaülekanne→pangakonto, kohale by Monday"
     }
   ],
   "links": {
